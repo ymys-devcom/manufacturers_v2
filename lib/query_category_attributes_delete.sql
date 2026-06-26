@@ -1,0 +1,1 @@
+CALL frDeleteManufacturerCategoryAttributes({{ManufacturerID}}, {{CategoryID}})

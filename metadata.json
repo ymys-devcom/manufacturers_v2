@@ -1,0 +1,27 @@
+{
+  "toolscriptVersion": "1.0.0",
+  "version": "43.0.9",
+  "pageUuid": "0f87abe8-ea25-11f0-b575-5f93801ef36d",
+  "appTemplate": {
+    "appMaxWidth": "1560px",
+    "pageCodeFolders": {
+      "object": {
+        "defaultPage": {
+          "array": []
+        },
+        "page1": {
+          "array": []
+        },
+        "list": {
+          "array": []
+        },
+        "details": {
+          "array": []
+        }
+      }
+    },
+    "rootScreen": "list",
+    "isFetching": true,
+    "version": "3.334.0"
+  }
+}
